@@ -1,0 +1,6 @@
+cif_id,barrier_1d,barrier_2d,barrier_3d,source
+de5,0.4883,0.4883,0.4883,mp_formula
+elz,0.3125,0.3125,0.4102,mp_formula
+mfu,0.752,1.8066,1.9434,mp_formula
+um1,0.8105,0.8105,0.8984,mp_formula
+lpt,0.5371,0.5566,0.5859,mp_formula

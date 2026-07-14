@@ -1,0 +1,21 @@
+id,composition,family,anion,split,log_conductivity,residual,has_cif,is_ordered,n_atoms,n_li,has_bvse,bvse_blind,method,score
+de5,Li3InCl6,Halide,halide,test,-2.690369832574101,3.7290012955081746,True,False,24.0,6.0,True,True,MLIP-MD (SQS/enumerated supercell),4.953021427349119
+yav,Li2VCl4,cholorides,halide,train,-5.158015195409886,2.8862724861697036,True,False,56.0,16.0,False,True,MLIP-MD (SQS/enumerated supercell),4.854308103093709
+2t8,LiV(PO4)F,Tavorite,mixed,train,-6.091514981121351,2.0670867797429064,True,False,18.0,2.0,True,True,MLIP-MD (SQS/enumerated supercell),4.143270452305249
+elz,Li3YBr6,halides,halide,test,-2.7166987712964503,3.74609362524896,True,False,30.0,6.000000000000001,True,True,MLIP-MD (SQS/enumerated supercell),4.118859452578951
+9wf,Li3ErI6,halides,halide,train,-3.1870866433571443,5.103898464064731,True,False,44.0,12.0,False,True,MLIP-MD (SQS/enumerated supercell),4.118859452578951
+opo,Li0.6[Li0.2Sn0.8S2],layered,sulfide,train,-3.9208187539523753,1.6659546415859547,True,False,28.0,5.046000000000001,True,True,MLIP-MD (SQS/enumerated supercell),3.795095367055078
+jqc,Li7BiO6,hexaoxometalates,oxide,train,-5.800000874803203,1.9613645388625685,True,False,15.0,7.0,False,True,MLIP-MD (SQS/enumerated supercell),3.788356748496346
+6l9,Li4B7O12Cl,boracites,mixed,train,-5.698970004336019,1.6359046256383465,True,False,216.0,32.600000000000016,False,True,MLIP-MD (SQS/enumerated supercell),3.7690125233507583
+ei3,Li3YCl6,halides,halide,test,-3.268411234813261,2.308483048481417,True,False,35.0,9.0,False,True,MLIP-MD (SQS/enumerated supercell),3.518635858794714
+l9v,Li3AlF6,fluorides,halide,train,-6.301029995663981,5.068296595827718,True,True,120.0,36.0,True,False,MLIP-MD (direct),3.4530214273491193
+t3k,Li1.9Mn0.9Ga0.1Cl4,chlorides,halide,train,-6.6252516539898965,1.6723994048443886,True,False,56.0,15.200000000000001,False,True,MLIP-MD (SQS/enumerated supercell),3.18967669677303
+gwu,(La0.7Li0.3)(Ti0.6Al0.4)O3,perovskites,oxide,test,-6.982966660701219,2.573896645747606,True,False,5.0,0.292,True,True,MLIP-MD (SQS/enumerated supercell),2.981263230644008
+kmv,Li4SnS4,Chalcogenidotetrelates,sulfide,train,-4.154901959985743,1.0303921913204093,True,False,48.0,16.0,False,True,MLIP-MD (SQS/enumerated supercell),2.9802904141449087
+ard,LiTa2PO8,oxides,oxide,test,-2.795880017344075,2.195178809102458,True,False,108.0,7.999999999999998,True,True,MLIP-MD (SQS/enumerated supercell),2.976080011912672
+bjw,Li2MnCl4,chlorides,halide,train,-5.319664486585437,1.4223980820791136,True,False,56.0,16.0,False,True,MLIP-MD (SQS/enumerated supercell),2.9726802918816397
+10u,Li3.2Si0.2P0.8S4,thio-LISICON,sulfide,train,-5.494850021680094,2.1260424674350986,True,True,50.0,20.0,False,True,MLIP-MD (direct),2.9575277777800992
+4p7,Li3ClO,antiperovskite,mixed,test,-1.6020599913279625,5.477749674351969,True,True,5.0,3.0,True,False,MLIP-MD (direct),2.926723818168697
+liv_718,Li4BN3H10,Other,other,train,-3.698970004,1.6678522387368164,True,True,72.0,16.0,False,True,MLIP-MD (direct),2.794841548988847
+dvn,Li2MgCl4,chlorides,halide,train,-6.204815410317576,1.202898002920949,True,False,56.0,16.0,False,True,MLIP-MD (SQS/enumerated supercell),2.7821583877418865
+ywe,Li6PS5I,argyrodites,mixed,train,-5.886056647693163,2.1245901445498525,True,False,100.0,24.023999999999965,False,True,MLIP-MD (SQS/enumerated supercell),2.6931183844803805
