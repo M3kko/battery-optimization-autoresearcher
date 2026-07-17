@@ -1,0 +1,13 @@
+# Excluded from the full MLIP-MD run — 2026-07-15
+# Dilute-Li perovskites: even an 800-atom cell holds <8 Li -> MSD diffusion
+# statistics are physically unobtainable; method-inapplicable (like BVSE-blind).
+# Covered by the comp-only branch + coverage flag instead.
+o9h
+h5i
+7e5
+4xq
+cy2
+0ii
+# Hydride that deterministically hangs the MACE neighbour list (pilot, 2x);
+# SQS/merge did not apply — needs separate investigation before re-queueing.
+liv_718
