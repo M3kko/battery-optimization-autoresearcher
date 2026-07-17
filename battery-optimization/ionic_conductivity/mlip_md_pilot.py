@@ -162,8 +162,12 @@ def nernst_einstein_sigma(D_cm2s, n_li, volume_A3, T=300.0):
 
 
 # ─────────────────────────── one structure ───────────────────────────────────
-def run_structure(structure, calc, temps, md_kw, max_atoms=400, min_len=10.0, label=""):
-    atoms, reps = to_md_atoms(structure, min_len=min_len, max_atoms=max_atoms)
+def run_structure(structure, calc, temps, md_kw, max_atoms=400, min_len=10.0, label="",
+                  atoms=None):
+    if atoms is None:
+        atoms, reps = to_md_atoms(structure, min_len=min_len, max_atoms=max_atoms)
+    else:
+        reps = ("pre", "built")            # supercell supplied by caller (e.g. SQS)
     n_li = atoms.get_chemical_symbols().count("Li")
     vol = atoms.get_volume()
     print(f"    cell {tuple(reps)} -> {len(atoms)} atoms, {n_li} Li, V={vol:.0f} Å³")
