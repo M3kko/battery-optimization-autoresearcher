@@ -1,0 +1,29 @@
+{
+ "id": "ux3",
+ "composition": "Li0.284Sm4.512Si3O12.91",
+ "log_conductivity": "-10.0",
+ "est_atoms": "20.706",
+ "split": "test",
+ "family": "",
+ "Ea": -0.4128758657644253,
+ "D0": 8.375746213383502e-13,
+ "logsigma": -1.3329050936202385,
+ "arr_r2": 0.05783529719241021,
+ "sigma300": 0.04646167968452934,
+ "worker": "1",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 100.0,
+ "n_md_atoms": 745,
+ "n_md_li": 10,
+ "supercell_method": "sqs",
+ "cueq": true,
+ "wall_s": 13844.5,
+ "finished_at": "2026-07-17T16:28:09Z"
+}

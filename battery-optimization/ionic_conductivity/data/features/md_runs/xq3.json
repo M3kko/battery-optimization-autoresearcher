@@ -1,0 +1,29 @@
+{
+ "id": "xq3",
+ "composition": "Li4Sr3Nb5.77Fe0.23O19.77",
+ "log_conductivity": "-10.0",
+ "est_atoms": "32.769999999999996",
+ "split": "test",
+ "family": "",
+ "Ea": 2.098524072125714,
+ "D0": 344.1746659751854,
+ "logsigma": -27.931211243502908,
+ "arr_r2": 0.7715516956589338,
+ "sigma300": 1.1716253411670436e-28,
+ "worker": "2",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 297,
+ "n_md_li": 36,
+ "supercell_method": "sqs",
+ "cueq": true,
+ "wall_s": 6279.6,
+ "finished_at": "2026-07-17T10:12:18Z"
+}

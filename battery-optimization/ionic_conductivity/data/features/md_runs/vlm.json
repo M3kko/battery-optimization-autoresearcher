@@ -1,0 +1,29 @@
+{
+ "id": "vlm",
+ "composition": "(La0.65Li0.35)(Ti0.7Al0.3)O3",
+ "log_conductivity": "-3.7931741239681513",
+ "est_atoms": "5.0",
+ "split": "test",
+ "family": "",
+ "Ea": 0.23903880925686077,
+ "D0": 8.362670493799643e-07,
+ "logsigma": -5.516605474701705,
+ "arr_r2": 0.16403721314978859,
+ "sigma300": 3.0436487061056426e-06,
+ "worker": "0",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 100.0,
+ "n_md_atoms": 400,
+ "n_md_li": 28,
+ "supercell_method": "sqs",
+ "cueq": true,
+ "wall_s": 11170.5,
+ "finished_at": "2026-07-17T23:18:32Z"
+}

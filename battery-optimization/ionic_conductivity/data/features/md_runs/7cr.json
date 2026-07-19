@@ -1,0 +1,29 @@
+{
+ "id": "7cr",
+ "composition": "Li2NaBP2O8",
+ "log_conductivity": "-17.356547323513812",
+ "est_atoms": "14.0",
+ "split": "test",
+ "family": "",
+ "Ea": 0.4566635424206882,
+ "D0": 6.51749395092182e-05,
+ "logsigma": -6.931662218571268,
+ "arr_r2": 0.7561437051336615,
+ "sigma300": 1.1704093469480544e-07,
+ "worker": "1",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 224,
+ "n_md_li": 32,
+ "supercell_method": "ordered",
+ "cueq": true,
+ "wall_s": 5136.3,
+ "finished_at": "2026-07-17T17:54:14Z"
+}

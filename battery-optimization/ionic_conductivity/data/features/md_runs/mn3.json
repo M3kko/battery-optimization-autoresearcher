@@ -1,0 +1,29 @@
+{
+ "id": "mn3",
+ "composition": "Li4SnSe4",
+ "log_conductivity": "-7.346787486224656",
+ "est_atoms": "9.0",
+ "split": "test",
+ "family": "",
+ "Ea": 0.27055833854607986,
+ "D0": 0.000934957347634749,
+ "logsigma": -2.4919466633908134,
+ "arr_r2": 0.9692311185360133,
+ "sigma300": 0.0032214644017378325,
+ "worker": "0",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 144,
+ "n_md_li": 64,
+ "supercell_method": "ordered",
+ "cueq": false,
+ "wall_s": 3219.9,
+ "finished_at": "2026-07-17T18:48:24Z"
+}

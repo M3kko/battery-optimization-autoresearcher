@@ -1,0 +1,29 @@
+{
+ "id": "mdp",
+ "composition": "Li7P3S11",
+ "log_conductivity": "-2.494850021680094",
+ "est_atoms": "21.0",
+ "split": "test",
+ "family": "",
+ "Ea": 0.1785311032584244,
+ "D0": 0.0005318358957262068,
+ "logsigma": -1.2538052880125234,
+ "arr_r2": 0.9760446294465587,
+ "sigma300": 0.05574356141113069,
+ "worker": "2",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 100.0,
+ "n_md_atoms": 84,
+ "n_md_li": 28,
+ "supercell_method": "ordered",
+ "cueq": false,
+ "wall_s": 6868.5,
+ "finished_at": "2026-07-17T14:16:51Z"
+}

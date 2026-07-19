@@ -1,0 +1,29 @@
+{
+ "id": "l2w",
+ "composition": "Li3.333Mg0.333P2S6",
+ "log_conductivity": "-7.086186147616283",
+ "est_atoms": "11.666",
+ "split": "test",
+ "family": "",
+ "Ea": 0.3921541503001946,
+ "D0": 0.003088855483560242,
+ "logsigma": -4.117838513057534,
+ "arr_r2": 0.8963384755246471,
+ "sigma300": 7.623624322134638e-05,
+ "worker": "2",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 100.0,
+ "n_md_atoms": 93,
+ "n_md_li": 26,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 6243.8,
+ "finished_at": "2026-07-17T18:30:12Z"
+}

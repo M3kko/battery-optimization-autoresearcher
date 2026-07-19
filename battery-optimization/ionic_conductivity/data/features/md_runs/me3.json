@@ -1,0 +1,29 @@
+{
+ "id": "me3",
+ "composition": "(La0.9Sr0.1)LiO2",
+ "log_conductivity": "-9.201349354554733",
+ "est_atoms": "4.0",
+ "split": "test",
+ "family": "",
+ "Ea": -0.8284097353052744,
+ "D0": 6.570805112847805e-16,
+ "logsigma": 3.8091879108291478,
+ "arr_r2": 0.40655840283961286,
+ "sigma300": 6444.480454141438,
+ "worker": "0",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 128,
+ "n_md_li": 32,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 3582.4,
+ "finished_at": "2026-07-18T00:18:44Z"
+}

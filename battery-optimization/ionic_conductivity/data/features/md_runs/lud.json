@@ -1,0 +1,29 @@
+{
+ "id": "lud",
+ "composition": "(La0.6Li0.4)(Ti0.8Al0.2)O3",
+ "log_conductivity": "-3.245651664288981",
+ "est_atoms": "5.0",
+ "split": "test",
+ "family": "",
+ "Ea": 0.46703601827729857,
+ "D0": 1.793696834007584e-10,
+ "logsigma": -13.000922321514913,
+ "arr_r2": 0.11894273127754207,
+ "sigma300": 9.978785297345834e-14,
+ "worker": "1",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 100.0,
+ "n_md_atoms": 400,
+ "n_md_li": 29,
+ "supercell_method": "sqs",
+ "cueq": true,
+ "wall_s": 10983.1,
+ "finished_at": "2026-07-17T23:51:26Z"
+}

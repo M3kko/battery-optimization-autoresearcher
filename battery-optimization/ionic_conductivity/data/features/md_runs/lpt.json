@@ -1,0 +1,29 @@
+{
+ "id": "lpt",
+ "composition": "Li4Nd3TeSbO12",
+ "log_conductivity": "-8.060480747381382",
+ "est_atoms": "21.0",
+ "split": "test",
+ "family": "",
+ "Ea": 0.5495553857420052,
+ "D0": 0.0032710934408076023,
+ "logsigma": -6.723385778799981,
+ "arr_r2": 0.8653405947271237,
+ "sigma300": 1.8906634179059255e-07,
+ "worker": "3",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 168,
+ "n_md_li": 32,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 4263.0,
+ "finished_at": "2026-07-17T13:45:29Z"
+}

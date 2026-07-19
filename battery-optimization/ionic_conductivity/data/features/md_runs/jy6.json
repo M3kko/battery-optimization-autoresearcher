@@ -1,0 +1,29 @@
+{
+ "id": "jy6",
+ "composition": "Li6PO5Cl",
+ "log_conductivity": "-9.0",
+ "est_atoms": "13.0",
+ "split": "test",
+ "family": "",
+ "Ea": -0.049693078012170655,
+ "D0": 9.659099102536043e-10,
+ "logsigma": -2.7529831391947006,
+ "arr_r2": 0.14150521617482725,
+ "sigma300": 0.0017661063856786142,
+ "worker": "0",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 208,
+ "n_md_li": 96,
+ "supercell_method": "ordered",
+ "cueq": true,
+ "wall_s": 5113.7,
+ "finished_at": "2026-07-17T17:54:23Z"
+}

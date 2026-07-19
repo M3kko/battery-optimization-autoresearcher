@@ -1,0 +1,29 @@
+{
+ "id": "um1",
+ "composition": "LiGaGeO4",
+ "log_conductivity": "-10.0",
+ "est_atoms": "7.0",
+ "split": "test",
+ "family": "",
+ "Ea": 1.646159690704237,
+ "D0": 0.18204885504460522,
+ "logsigma": -23.54128461810659,
+ "arr_r2": 0.6306156411601962,
+ "sigma300": 2.8755133081414343e-24,
+ "worker": "0",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 252,
+ "n_md_li": 36,
+ "supercell_method": "sqs",
+ "cueq": true,
+ "wall_s": 5008.4,
+ "finished_at": "2026-07-17T20:12:15Z"
+}

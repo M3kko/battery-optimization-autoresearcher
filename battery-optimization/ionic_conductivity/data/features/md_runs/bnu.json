@@ -1,0 +1,29 @@
+{
+ "id": "bnu",
+ "composition": "LiGa0.5Al0.5GeO4",
+ "log_conductivity": "-10.0",
+ "est_atoms": "7.0",
+ "split": "test",
+ "family": "",
+ "Ea": -0.9607862383002266,
+ "D0": 2.933723505536057e-19,
+ "logsigma": 2.4674409153462866,
+ "arr_r2": 0.7767988252569782,
+ "sigma300": 293.3870331247106,
+ "worker": "3",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 252,
+ "n_md_li": 36,
+ "supercell_method": "sqs",
+ "cueq": true,
+ "wall_s": 4914.5,
+ "finished_at": "2026-07-17T19:57:41Z"
+}

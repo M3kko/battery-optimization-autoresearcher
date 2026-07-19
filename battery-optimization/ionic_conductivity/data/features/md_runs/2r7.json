@@ -1,0 +1,29 @@
+{
+ "id": "2r7",
+ "composition": "Li3Cr(MoO4)3",
+ "log_conductivity": "-8.496209316942819",
+ "est_atoms": "19.0",
+ "split": "test",
+ "family": "",
+ "Ea": 1.7039107841969081,
+ "D0": 0.27817069996165217,
+ "logsigma": -24.275573737997,
+ "arr_r2": 0.7764397246327637,
+ "sigma300": 5.301835661726688e-25,
+ "worker": "2",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 100.0,
+ "n_md_atoms": 152,
+ "n_md_li": 24,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 8924.4,
+ "finished_at": "2026-07-17T16:45:44Z"
+}

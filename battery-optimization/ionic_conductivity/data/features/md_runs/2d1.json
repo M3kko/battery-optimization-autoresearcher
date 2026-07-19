@@ -1,0 +1,29 @@
+{
+ "id": "2d1",
+ "composition": "Li5.5La3Nb1.75Y0.25O12",
+ "log_conductivity": "-4.037157318798758",
+ "est_atoms": "22.5",
+ "split": "test",
+ "family": "",
+ "Ea": 0.2525835131308369,
+ "D0": 0.00015069955207809961,
+ "logsigma": -2.9569760357375894,
+ "arr_r2": 0.9861641543778931,
+ "sigma300": 0.001104139544368927,
+ "worker": "2",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 180,
+ "n_md_li": 44,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 4333.7,
+ "finished_at": "2026-07-17T12:22:02Z"
+}

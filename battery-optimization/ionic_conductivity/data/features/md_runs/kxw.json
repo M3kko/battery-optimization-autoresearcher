@@ -1,0 +1,29 @@
+{
+ "id": "kxw",
+ "composition": "LiAlGeO4",
+ "log_conductivity": "-10.0",
+ "est_atoms": "7.0",
+ "split": "test",
+ "family": "",
+ "Ea": -1.0592455908961051,
+ "D0": 9.55422005123589e-20,
+ "logsigma": 3.6431508825277645,
+ "arr_r2": 0.7767988252569777,
+ "sigma300": 4396.943474535143,
+ "worker": "2",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 252,
+ "n_md_li": 36,
+ "supercell_method": "ordered",
+ "cueq": true,
+ "wall_s": 5796.0,
+ "finished_at": "2026-07-17T20:06:50Z"
+}

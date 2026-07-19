@@ -1,0 +1,29 @@
+{
+ "id": "o0a",
+ "composition": "Li4Ge0.75Sn0.25Se4",
+ "log_conductivity": "-5.221848749616356",
+ "est_atoms": "9.0",
+ "split": "test",
+ "family": "",
+ "Ea": 0.34891643639119535,
+ "D0": 0.0025151537964601942,
+ "logsigma": -3.361669425353146,
+ "arr_r2": 0.9983210388857195,
+ "sigma300": 0.00043484108894354593,
+ "worker": "1",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 144,
+ "n_md_li": 64,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 3305.6,
+ "finished_at": "2026-07-17T18:49:48Z"
+}

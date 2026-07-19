@@ -1,0 +1,29 @@
+{
+ "id": "24k",
+ "composition": "Li7Ge3PS12",
+ "log_conductivity": "-3.958607314841775",
+ "est_atoms": "23.0",
+ "split": "test",
+ "family": "",
+ "Ea": 0.23451392570678742,
+ "D0": 0.0007894371367384221,
+ "logsigma": -2.085757636289114,
+ "arr_r2": 0.9807764198636277,
+ "sigma300": 0.008208094799959025,
+ "worker": "2",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 184,
+ "n_md_li": 55,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 3401.0,
+ "finished_at": "2026-07-17T11:09:25Z"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "br1",
+ "composition": "Li3AlN2",
+ "log_conductivity": "-7.301029995663981",
+ "est_atoms": "6.0",
+ "split": "test",
+ "family": "",
+ "Ea": -0.0744376051245484,
+ "D0": 3.139914072576961e-11,
+ "logsigma": -3.7095529950154034,
+ "arr_r2": 0.0026283714944106418,
+ "sigma300": 0.00019518525436650023,
+ "worker": "3",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 384,
+ "n_md_li": 192,
+ "supercell_method": "ordered",
+ "cueq": true,
+ "wall_s": 6168.2,
+ "finished_at": "2026-07-17T21:40:39Z"
+}

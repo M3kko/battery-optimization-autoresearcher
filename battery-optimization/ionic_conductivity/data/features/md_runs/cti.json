@@ -1,0 +1,29 @@
+{
+ "id": "cti",
+ "composition": "Li5.4La3Nb1.8Y0.2O12",
+ "log_conductivity": "-4.17134010346468",
+ "est_atoms": "22.4",
+ "split": "test",
+ "family": "",
+ "Ea": 0.3248251250568298,
+ "D0": 0.0004510766463324427,
+ "logsigma": -3.7016279460621426,
+ "arr_r2": 0.9585332375165927,
+ "sigma300": 0.00019877971057882804,
+ "worker": "1",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 179,
+ "n_md_li": 43,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 4282.6,
+ "finished_at": "2026-07-17T12:37:13Z"
+}

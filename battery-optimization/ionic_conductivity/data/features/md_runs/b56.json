@@ -1,0 +1,29 @@
+{
+ "id": "b56",
+ "composition": "Li2Mg2(MoO4)3",
+ "log_conductivity": "-10.0",
+ "est_atoms": "19.0",
+ "split": "test",
+ "family": "",
+ "Ea": 0.5235208753976849,
+ "D0": 1.200399336321971e-05,
+ "logsigma": -9.013402813499,
+ "arr_r2": 0.79575081521851,
+ "sigma300": 9.69610224582973e-10,
+ "worker": "0",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 100.0,
+ "n_md_atoms": 228,
+ "n_md_li": 23,
+ "supercell_method": "sqs",
+ "cueq": true,
+ "wall_s": 10679.4,
+ "finished_at": "2026-07-17T16:28:58Z"
+}

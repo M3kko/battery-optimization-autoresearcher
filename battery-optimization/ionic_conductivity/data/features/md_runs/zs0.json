@@ -1,0 +1,29 @@
+{
+ "id": "zs0",
+ "composition": "La(Li0.76Mg0.08)O2",
+ "log_conductivity": "-9.138465589140962",
+ "est_atoms": "3.84",
+ "split": "test",
+ "family": "",
+ "Ea": 1.8388443004639548,
+ "D0": 251.32336411383804,
+ "logsigma": -23.540639835879304,
+ "arr_r2": 0.9077784043530881,
+ "sigma300": 2.87978565554337e-24,
+ "worker": "1",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 100.0,
+ "n_md_atoms": 122,
+ "n_md_li": 24,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 6608.4,
+ "finished_at": "2026-07-18T01:41:41Z"
+}

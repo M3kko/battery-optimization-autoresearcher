@@ -1,0 +1,29 @@
+{
+ "id": "cfy",
+ "composition": "Li2P2S6",
+ "log_conductivity": "-10.10790539730952",
+ "est_atoms": "10.0",
+ "split": "test",
+ "family": "",
+ "Ea": 2.3520368072227527,
+ "D0": 18156407.77230102,
+ "logsigma": -27.47553305878279,
+ "arr_r2": 0.8485481101096678,
+ "sigma300": 3.345545503706826e-28,
+ "worker": "3",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 160,
+ "n_md_li": 32,
+ "supercell_method": "ordered",
+ "cueq": false,
+ "wall_s": 3296.8,
+ "finished_at": "2026-07-17T18:35:40Z"
+}

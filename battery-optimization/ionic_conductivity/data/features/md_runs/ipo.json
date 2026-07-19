@@ -1,0 +1,29 @@
+{
+ "id": "ipo",
+ "composition": "Li7La3Hf2O12",
+ "log_conductivity": "-6.006563769502388",
+ "est_atoms": "24.0",
+ "split": "test",
+ "family": "",
+ "Ea": 1.7424366155908204,
+ "D0": 15.207534966498592,
+ "logsigma": -22.88551208835593,
+ "arr_r2": 0.8683065591616438,
+ "sigma300": 1.3016310848660427e-23,
+ "worker": "0",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 192,
+ "n_md_li": 56,
+ "supercell_method": "ordered",
+ "cueq": false,
+ "wall_s": 4969.4,
+ "finished_at": "2026-07-17T09:51:29Z"
+}

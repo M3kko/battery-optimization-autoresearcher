@@ -1,0 +1,29 @@
+{
+ "id": "ro9",
+ "composition": "Li3BP2O8",
+ "log_conductivity": "-11.017728766960431",
+ "est_atoms": "14.0",
+ "split": "test",
+ "family": "",
+ "Ea": 2.0211661381543924,
+ "D0": 11843.173847269685,
+ "logsigma": -24.75596744444025,
+ "arr_r2": 0.8949866170475266,
+ "sigma300": 1.7540119810661395e-25,
+ "worker": "3",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 224,
+ "n_md_li": 48,
+ "supercell_method": "ordered",
+ "cueq": true,
+ "wall_s": 5243.0,
+ "finished_at": "2026-07-17T17:40:31Z"
+}

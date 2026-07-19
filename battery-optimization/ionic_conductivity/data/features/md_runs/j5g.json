@@ -1,0 +1,29 @@
+{
+ "id": "j5g",
+ "composition": "Li6La3Nb1.5Y0.5O12",
+ "log_conductivity": "-3.72584215073632",
+ "est_atoms": "23.0",
+ "split": "test",
+ "family": "",
+ "Ea": 0.2682594496644022,
+ "D0": 0.00018689198568466685,
+ "logsigma": -3.1037977487438932,
+ "arr_r2": 0.9229896773045438,
+ "sigma300": 0.0007874124028511985,
+ "worker": "0",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 183,
+ "n_md_li": 47,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 4337.1,
+ "finished_at": "2026-07-17T12:18:37Z"
+}

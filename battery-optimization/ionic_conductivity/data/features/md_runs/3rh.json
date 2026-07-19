@@ -1,0 +1,29 @@
+{
+ "id": "3rh",
+ "composition": "Li6.5La3Nb1.25Y0.75O12 ",
+ "log_conductivity": "-3.5686362358410126",
+ "est_atoms": "23.5",
+ "split": "test",
+ "family": "",
+ "Ea": 0.35545231679071904,
+ "D0": 0.00036789501957179744,
+ "logsigma": -4.234081355502359,
+ "arr_r2": 0.9096976907213709,
+ "sigma300": 5.8333581892494596e-05,
+ "worker": "1",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 50.0,
+ "n_md_atoms": 188,
+ "n_md_li": 52,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 4406.1,
+ "finished_at": "2026-07-17T11:25:41Z"
+}

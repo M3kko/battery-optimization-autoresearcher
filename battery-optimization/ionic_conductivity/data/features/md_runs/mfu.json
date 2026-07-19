@@ -1,0 +1,29 @@
+{
+ "id": "mfu",
+ "composition": "Li3Fe(MoO4)3",
+ "log_conductivity": "-9.229884705212898",
+ "est_atoms": "19.0",
+ "split": "test",
+ "family": "",
+ "Ea": 0.7001346158730001,
+ "D0": 0.0004210567473134534,
+ "logsigma": -10.23787393285052,
+ "arr_r2": 0.8545495514486241,
+ "sigma300": 5.782638816807111e-11,
+ "worker": "3",
+ "host": "ip-172-31-32-134",
+ "dtype": "float32",
+ "temps": [
+  600,
+  800,
+  1000,
+  1200
+ ],
+ "prod_ps": 100.0,
+ "n_md_atoms": 152,
+ "n_md_li": 24,
+ "supercell_method": "sqs",
+ "cueq": false,
+ "wall_s": 8803.4,
+ "finished_at": "2026-07-17T16:12:43Z"
+}
